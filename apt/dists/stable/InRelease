@@ -5,35 +5,35 @@ Origin: hirz
 Label: hirz
 Suite: stable
 Codename: stable
-Date: Sat, 21 Nov 2026 09:17:50 UTC
+Date: Tue, 08 Dec 2026 19:09:13 UTC
 Architectures: amd64 arm64
 Components: main
 Description: hirz packages for Debian and Ubuntu
 MD5Sum:
- 8ed6bf1b48d2cbb87b26e99357c7c86a 1141 main/binary-amd64/Packages
- ab6b00cc2b8bf8dab5fd2b60b303cc60 753 main/binary-amd64/Packages.gz
+ 2f9413cc1273275414a5990d5f64f359 1141 main/binary-amd64/Packages
+ 2157442bc51e4416d5b024f0225d4131 753 main/binary-amd64/Packages.gz
  16d06b32a4ce14a2ed2538305a55e1d4 126 main/binary-amd64/Release
- 995ea09d5c784cdbab342f21619ec4ef 1140 main/binary-arm64/Packages
- 6de827356d34b4beeb61d2fe0779bcdc 751 main/binary-arm64/Packages.gz
+ 25baec562fcd31f131a600df8c0cc392 1140 main/binary-arm64/Packages
+ e5250a2992a7571b06110a3ac57cc186 754 main/binary-arm64/Packages.gz
  872fea7948a6539d381777671ac036f8 126 main/binary-arm64/Release
 SHA1:
- 55d01b62a2f785a8f214ccb7e5468d1654195449 1141 main/binary-amd64/Packages
- d2d50f1cc2167c230d19f11ca11db8d7b216e40c 753 main/binary-amd64/Packages.gz
+ 7b5447afb28d5920594232d61b5dc14b2d884223 1141 main/binary-amd64/Packages
+ 47c1999af7f7bfac3f6fa0039c695a99ceff75b4 753 main/binary-amd64/Packages.gz
  e1680e96b2184422a6b59ee39eb5f56b21ef103b 126 main/binary-amd64/Release
- 5a9e8cb2ed8102aa6b96d68fec8797a7133ace37 1140 main/binary-arm64/Packages
- b5186b455646361cdc027437368bfbd09edf8947 751 main/binary-arm64/Packages.gz
+ 2c37250c75cf2937cc00b246d1195f3583b3b4a0 1140 main/binary-arm64/Packages
+ d7fafb8cd12ed7e3ff98ea2831dbd0eed8207ccc 754 main/binary-arm64/Packages.gz
  f897fe6b20aead5df5dd752e37198cf69e4275c4 126 main/binary-arm64/Release
 SHA256:
- 5ad76df1764d157f66bcf6508e5bdaca438096cd505868cb649f8e112b50c8c8 1141 main/binary-amd64/Packages
- 807c282bf4e5d490549f734e017fda028e22c07a659ab2e22ffd689aa61c678a 753 main/binary-amd64/Packages.gz
+ e329b721223a321596e3cd55e54811534b16261a8ea3b67ea6bd782151ae73cb 1141 main/binary-amd64/Packages
+ 5afd08d40099a4d33a2b3218fba1dedc54fa5320c93784ca447ec57d9e488eb2 753 main/binary-amd64/Packages.gz
  c0e7f7444c6247adcfe88cfb184e9550fb8a2ce8254c563f4efeda9f8a194a0b 126 main/binary-amd64/Release
- 43c8027f2d6b9bf6578ededa2ef8e9361a76a82d19a519229107c0ec168c4b39 1140 main/binary-arm64/Packages
- 5eacb9ae5c7fb9ccff762614230a5f258aceb4e8067f5cc83bbc107706cc8791 751 main/binary-arm64/Packages.gz
+ 6fe229059398ea3183dce6a3564d14f3c2906fbd3d7a2cae70d61aa04ad93eea 1140 main/binary-arm64/Packages
+ 1ef76f32d4c92054190c50ae408323226457f488dc8d03fb12a6ff3b99b26ef1 754 main/binary-arm64/Packages.gz
  072d77f19cbf77c41156b787e7f6c7d26694b173f380cf8eb8df1b198489f018 126 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRYMRbCVbhyr4iMqUDlmVMxAmF3mgUCawFhvgAKCRDlmVMxAmF3
-mtFMAQCyDNcA5fiWtEU1urr/Vogui/VQZB0Y72DmLJkg/08ldgD/ctkX/WmEKsD/
-xyuP+P43RmHU+FwJeNAEKdjdYYevJgs=
-=Z+9d
+iHUEARYKAB0WIQRYMRbCVbhyr4iMqUDlmVMxAmF3mgUCaxhV2QAKCRDlmVMxAmF3
+mkvkAQCB5kh8qDo02KMkbPCQLKcKZauEsiQa90ED8hIHX8Dr7wEAtnQ5qOUFLh7z
+BhUlevoi2ixMP2n2iR1Dn+S2ON/q6QQ=
+=OlNz
 -----END PGP SIGNATURE-----

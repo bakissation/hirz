@@ -1,5 +1,5 @@
 Package: hirz
-Version: 0.1.1-1
+Version: 0.1.2-1
 Architecture: amd64
 Maintainer: Abdelbaki Berkati <bakissation@users.noreply.github.com>
 Installed-Size: 13068
@@ -9,11 +9,11 @@ Suggests: xdg-native-messaging-proxy
 Homepage: https://github.com/bakissation/hirz
 Priority: optional
 Section: utils
-Filename: pool/main/h/hirz/hirz_0.1.1-1_amd64.deb
-Size: 2023916
-SHA256: 1d1e4137c78ca199ca1e1ec149556fc04cc790df442de0a81e40c6744a6301d0
-SHA1: e74f7a411fb137428e1b79a92a2286dc01b3d5ec
-MD5sum: 9280d627190b8dcaac598bbf738c58af
+Filename: pool/main/h/hirz/hirz_0.1.2-1_amd64.deb
+Size: 2024468
+SHA256: 4250d0acd38da65f944e24ce07ed697da8bd34b5fcd4eff8061fe989d588f8a4
+SHA1: 28b076b36bf95667225ad6f8a053108217c7d1e6
+MD5sum: a0f96713e501aac3c5b32db392d46fda
 Description: passkey authenticator for Linux
  hirz keeps your passkeys (WebAuthn / FIDO2) in an encrypted vault folder that
  your own folder sync can copy between your computers. It appears to browsers
