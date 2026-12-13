@@ -113,3 +113,8 @@ notes = "UEFI target only (getrandom); never compiled for Linux. No cargo-vet au
 version = "1.20.1"
 criteria = "safe-to-deploy"
 notes = "argon2 family (RustCrypto), used by hirz-crypto for the PIN and backup passphrase KDF. These major versions are not covered by the imported audit sets yet. No cargo-vet audit recorded here; RustSec advisories through cargo deny."
+
+[[exemptions.zeroize]]
+version = "1.9.2"
+criteria = "safe-to-deploy"
+notes = "Used by hirz-crypto and hirz-proto to wipe secrets. Imported audits cover up to 1.9.1; the 1.9.1 to 1.9.2 delta was read before this exemption: no build script and no new dependencies; slice zeroing now uses a bulk fill followed by the existing asm optimization barrier on supported targets instead of per-element volatile writes, with new unsafe in src/bulk.rs. No cargo-vet audit recorded here; RustSec advisories through cargo deny."
